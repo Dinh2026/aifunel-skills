@@ -4,21 +4,21 @@
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/v2.0-Plugin%20Ready-6d28d9?style=for-the-badge&labelColor=1e1033" alt="v2.0"/>
-  <img src="https://img.shields.io/badge/Skills-20-6d28d9?style=for-the-badge&labelColor=1e1033" alt="20 Skills"/>
-  <img src="https://img.shields.io/badge/Agents-4-be185d?style=for-the-badge&labelColor=1e1033" alt="4 Agents"/>
-  <img src="https://img.shields.io/badge/Workflows-3-0f766e?style=for-the-badge&labelColor=1e1033" alt="3 Workflows"/>
+  <img src="https://img.shields.io/badge/v3.0-Ai%20Funel%20Powered-6d28d9?style=for-the-badge&labelColor=1e1033" alt="v3.0"/>
+  <img src="https://img.shields.io/badge/Skills-27-6d28d9?style=for-the-badge&labelColor=1e1033" alt="27 Skills"/>
+  <img src="https://img.shields.io/badge/Agents-5-be185d?style=for-the-badge&labelColor=1e1033" alt="5 Agents"/>
+  <img src="https://img.shields.io/badge/Workflows-4-0f766e?style=for-the-badge&labelColor=1e1033" alt="4 Workflows"/>
   <img src="https://img.shields.io/badge/Market-Vietnam%202025--2026-f97316?style=for-the-badge&labelColor=1e1033" alt="Vietnam Market"/>
   <img src="https://img.shields.io/badge/License-MIT-22c55e?style=for-the-badge&labelColor=1e1033" alt="MIT License"/>
 </p>
 
 <p align="center">
-  <a href="https://github.com/minhnv0807/fullstack-mkt-skills/stargazers"><img src="https://img.shields.io/github/stars/minhnv0807/fullstack-mkt-skills?style=flat-square&color=yellow" alt="Stars"/></a>
-  <a href="https://github.com/minhnv0807/fullstack-mkt-skills/network/members"><img src="https://img.shields.io/github/forks/minhnv0807/fullstack-mkt-skills?style=flat-square&color=blue" alt="Forks"/></a>
-  <a href="https://github.com/minhnv0807/fullstack-mkt-skills/issues"><img src="https://img.shields.io/github/issues/minhnv0807/fullstack-mkt-skills?style=flat-square&color=red" alt="Issues"/></a>
-  <a href="https://github.com/minhnv0807/fullstack-mkt-skills/pulls"><img src="https://img.shields.io/github/issues-pr/minhnv0807/fullstack-mkt-skills?style=flat-square&color=green" alt="PRs"/></a>
-  <a href="https://github.com/minhnv0807/fullstack-mkt-skills/commits/master"><img src="https://img.shields.io/github/last-commit/minhnv0807/fullstack-mkt-skills?style=flat-square&color=violet" alt="Last commit"/></a>
-  <a href="https://github.com/minhnv0807/fullstack-mkt-skills/actions/workflows/validate.yml"><img src="https://img.shields.io/github/actions/workflow/status/minhnv0807/fullstack-mkt-skills/validate.yml?style=flat-square&label=validate" alt="CI"/></a>
+  <a href="https://github.com/Dinh2026/aifunel-skills/stargazers"><img src="https://img.shields.io/github/stars/Dinh2026/aifunel-skills?style=flat-square&color=yellow" alt="Stars"/></a>
+  <a href="https://github.com/Dinh2026/aifunel-skills/network/members"><img src="https://img.shields.io/github/forks/Dinh2026/aifunel-skills?style=flat-square&color=blue" alt="Forks"/></a>
+  <a href="https://github.com/Dinh2026/aifunel-skills/issues"><img src="https://img.shields.io/github/issues/Dinh2026/aifunel-skills?style=flat-square&color=red" alt="Issues"/></a>
+  <a href="https://github.com/Dinh2026/aifunel-skills/pulls"><img src="https://img.shields.io/github/issues-pr/Dinh2026/aifunel-skills?style=flat-square&color=green" alt="PRs"/></a>
+  <a href="https://github.com/Dinh2026/aifunel-skills/commits/master"><img src="https://img.shields.io/github/last-commit/Dinh2026/aifunel-skills?style=flat-square&color=violet" alt="Last commit"/></a>
+  <a href="https://github.com/Dinh2026/aifunel-skills/actions/workflows/validate.yml"><img src="https://img.shields.io/github/actions/workflow/status/Dinh2026/aifunel-skills/validate.yml?style=flat-square&label=validate" alt="CI"/></a>
 </p>
 
 <p align="center">
@@ -29,12 +29,12 @@
   <a href="VERSIONS.md"><b>Versions</b></a>
 </p>
 
-<h1 align="center">Fullstack Marketing Skills</h1>
+<h1 align="center">Ai Funel — Fullstack Marketing Skills</h1>
 
 <p align="center">
-  <strong>Turn any AI into a professional marketing assistant — built for the Vietnamese market.</strong>
+  <strong>Turn any AI into a $100M marketing machine — powered by Ai Funel.</strong>
   <br/>
-  <sub>Framework <b>Over Powers Agency</b> | Claude Code + ChatGPT + Gemini + Copilot + Cursor</sub>
+  <sub>Framework <b>Ai Funel</b> | $100M Offers + Leads + Sales System | Claude Code + ChatGPT + Gemini + Copilot + Cursor</sub>
 </p>
 
 <p align="center">
@@ -108,14 +108,14 @@ Every time after:
 
 ```bash
 # In Claude Code
-/plugin marketplace add minhnv0807/fullstack-mkt-skills
+/plugin marketplace add Dinh2026/aifunel-skills
 /plugin install fullstack-mkt-skills
 ```
 
 ### Option 2: Clone + Install
 
 ```bash
-git clone https://github.com/minhnv0807/fullstack-mkt-skills.git
+git clone https://github.com/Dinh2026/aifunel-skills.git
 cd fullstack-mkt-skills
 ```
 
@@ -162,7 +162,7 @@ Copy `.md` files as Custom Instructions or context. Each file is a standalone pr
 
 ---
 
-## 20 Skills
+## 27 Skills
 
 <table>
 <tr><th>#</th><th>Skill</th><th>What it does</th><th>Category</th></tr>
@@ -266,41 +266,76 @@ Copy `.md` files as Custom Instructions or context. Each file is a standalone pr
 ![Operations](https://img.shields.io/badge/-Operations-1d4ed8?style=flat-square)
 
 </td></tr>
-<tr><td><code>19</code></td><td><a href="skills/19-ab-test-setup/SKILL.md"><b>A/B Test Setup</b></a> <sup>NEW</sup></td><td>Sample size + 8 what-to-test + significance analysis</td><td>
+<tr><td><code>19</code></td><td><a href="skills/19-ab-test-setup/SKILL.md"><b>A/B Test Setup</b></a></td><td>Sample size + 8 what-to-test + significance analysis</td><td>
 
 ![Performance](https://img.shields.io/badge/-Performance-c2410c?style=flat-square)
+
+</td></tr>
+<tr><td><code>20</code></td><td><a href="skills/20-grand-slam-offer/SKILL.md"><b>Grand Slam Offer</b></a> <sup>NEW</sup></td><td>$100M Offer builder — dream outcome + obstacle map + solution stack + guarantee</td><td>
+
+![Strategy](https://img.shields.io/badge/-Strategy-6d28d9?style=flat-square)
+
+</td></tr>
+<tr><td><code>21</code></td><td><a href="skills/21-rule-of-100/SKILL.md"><b>Rule of 100</b></a> <sup>NEW</sup></td><td>Core Four lead machine + More-Better-New scaling + $100M Tracker</td><td>
+
+![Operations](https://img.shields.io/badge/-Operations-1d4ed8?style=flat-square)
+
+</td></tr>
+<tr><td><code>22</code></td><td><a href="skills/22-sales-system/SKILL.md"><b>Sales System</b></a> <sup>NEW</sup></td><td>Gametape Review + Objection Looping AAA + Speed-to-Lead</td><td>
+
+![Operations](https://img.shields.io/badge/-Operations-1d4ed8?style=flat-square)
+
+</td></tr>
+<tr><td><code>23</code></td><td><a href="skills/23-lead-magnet-system/SKILL.md"><b>Lead Magnet System</b></a> <sup>NEW</sup></td><td>Wrapper offer (Premium/Free/Discount) + lead magnet design + friction control</td><td>
+
+![Strategy](https://img.shields.io/badge/-Strategy-6d28d9?style=flat-square)
+
+</td></tr>
+<tr><td><code>24</code></td><td><a href="skills/24-proof-engine/SKILL.md"><b>Proof Engine</b></a> <sup>NEW</sup></td><td>Before-During-After video + proof collection + Word-of-Mouth referral</td><td>
+
+![Content](https://img.shields.io/badge/-Content-b45309?style=flat-square)
+
+</td></tr>
+<tr><td><code>25</code></td><td><a href="skills/25-scaling-team/SKILL.md"><b>Scaling Team</b></a> <sup>NEW</sup></td><td>Monday Hour One + BLUF communication + 1-3-1 problem solving + Pay framework</td><td>
+
+![Operations](https://img.shields.io/badge/-Operations-1d4ed8?style=flat-square)
+
+</td></tr>
+<tr><td><code>26</code></td><td><a href="skills/26-business-audit/SKILL.md"><b>Business Audit</b></a> <sup>NEW</sup></td><td>6-stage growth map + constraint diagnosis + 30-90 day roadmap</td><td>
+
+![Strategy](https://img.shields.io/badge/-Strategy-6d28d9?style=flat-square)
 
 </td></tr>
 </table>
 
 ---
 
-## 4 Agents
+## 5 Agents
 
 ```
-                        ┌─────────────────────┐
-                        │   MKT STRATEGIST    │
-                        │ Planning + Strategy │
-                        │ Skills: 00,02,08,09,│
-                        │         16,17       │
-                        └─────────┬───────────┘
-                                  │
-              ┌───────────────────┼───────────────────┐
-              │                   │                   │
-    ┌─────────▼─────────┐ ┌──────▼──────────┐ ┌──────▼──────────┐
-    │ CONTENT PRODUCER  │ │ PERF. ANALYST   │ │ CHANNEL OPERATOR│
-    │ Content + Scripts │ │ Data + Reports  │ │ Channels+Landing│
-    │ 01, 04, 05, 06    │ │ 03,07,10,13,19  │ │ 11,12,14,15,18  │
-    └───────────────────┘ └─────────────────┘ └─────────────────┘
+                        ┌─────────────────────────┐
+                        │    MKT STRATEGIST        │
+                        │  Planning + Strategy     │
+                        │  00,02,08,09,16,17,20,23 │
+                        └────────────┬────────────┘
+                                     │
+         ┌──────────────┬────────────┼────────────┬──────────────┐
+         │              │            │            │              │
+  ┌──────▼──────┐ ┌─────▼─────┐ ┌───▼───────┐ ┌──▼──────────┐ ┌▼────────────┐
+  │  CONTENT    │ │  PERF.    │ │  CHANNEL  │ │  GROWTH     │ │  $100M      │
+  │  PRODUCER   │ │  ANALYST  │ │  OPERATOR │ │  OPERATOR   │ │  CLOSER     │
+  │ 01,04,05,06 │ │03,07,10,  │ │11,12,14,  │ │21,25,26     │ │22,24        │
+  │    24       │ │ 13,19     │ │ 15,18     │ │             │ │             │
+  └─────────────┘ └───────────┘ └───────────┘ └─────────────┘ └─────────────┘
 ```
 
 ---
 
-## 3 Workflows
+## 4 Workflows
 
 ### Campaign Launch (14-21 days)
 ```
-08 Competitors → 09 Insights → 00 Plan → 02 Brief → 01+04+05 Content → 06 UGC → 11+12 Channels
+26 Audit → 20 Offer → 08 Competitors → 09 Insights → 00 Plan → 23 Lead Magnet → 02 Brief → 01+04+05 Content → 06 UGC → 11+12 Channels
 ```
 
 ### Monthly Cycle (3-5 days)
@@ -310,7 +345,12 @@ Copy `.md` files as Custom Instructions or context. Each file is a standalone pr
 
 ### Content Production (weekly)
 ```
-Review calendar → 04 Script → Film/Edit → 05 Ad copy → Schedule posts
+Review calendar → 04 Script → Film/Edit → 05 Ad copy → 24 Proof → Schedule posts
+```
+
+### $100M Revenue Engine (14-day sprint) ← NEW
+```
+26 Audit → 20 Offer → 23 Lead Magnet → 21 Rule of 100 → 22 Sales System → 24 Proof → 25 Scale Team
 ```
 
 ---
@@ -424,19 +464,20 @@ Contributions welcome in any language — just make sure to specify target marke
 
 ## Credits
 
-- **Inspired by:** [coreyhaines31/marketingskills](https://github.com/coreyhaines31/marketingskills) — foundation skill concept + plugin spec
+- **Powered by:** Ai Funel — Full-stack Marketing AI Framework
+- **Knowledge Base:** $100M Offers, $100M Leads, Sales & Scaling Frameworks
 - **Spec:** [Agent Skills Spec](https://agentskills.io)
-- **Framework:** Over Powers Agency — VN market 2025-2026
+- **Market:** Vietnam 2025-2026
 
 ---
 
 ## Star History
 
-<a href="https://star-history.com/#minhnv0807/fullstack-mkt-skills&Date">
+<a href="https://star-history.com/#Dinh2026/aifunel-skills&Date">
  <picture>
-   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/svg?repos=minhnv0807/fullstack-mkt-skills&type=Date&theme=dark" />
-   <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/svg?repos=minhnv0807/fullstack-mkt-skills&type=Date" />
-   <img alt="Star History Chart" src="https://api.star-history.com/svg?repos=minhnv0807/fullstack-mkt-skills&type=Date" />
+   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/svg?repos=Dinh2026/aifunel-skills&type=Date&theme=dark" />
+   <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/svg?repos=Dinh2026/aifunel-skills&type=Date" />
+   <img alt="Star History Chart" src="https://api.star-history.com/svg?repos=Dinh2026/aifunel-skills&type=Date" />
  </picture>
 </a>
 
@@ -451,7 +492,7 @@ MIT — free to use, modify, distribute.
 ---
 
 <p align="center">
-  <strong>Framework:</strong> Over Powers Agency
+  <strong>Framework:</strong> Ai Funel
   <br/>
   <strong>Benchmark:</strong> Vietnam Market 2025-2026
   <br/>
@@ -459,5 +500,8 @@ MIT — free to use, modify, distribute.
 </p>
 
 <p align="center">
-  <sub>Built with AI, for marketers who use AI.</sub>
+  <sub>Powered by Ai Funel — Built with AI, for marketers who use AI.</sub>
 </p>
+
+
+

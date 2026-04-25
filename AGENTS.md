@@ -1,4 +1,4 @@
-# AGENTS.md — Fullstack Marketing Skills
+﻿# AGENTS.md — Fullstack Marketing Skills
 
 > Huong dan cho bat ky AI agent nao (khong chi Claude) lam viec voi repo nay.
 
@@ -6,7 +6,7 @@
 
 Repo nay chua **Agent Skills** theo [Agent Skills Specification](https://agentskills.io) — cai dat duoc vao `.agents/skills/` (hoac `.claude/skills/` voi Claude Code).
 
-Repo cung hoat dong nhu **Claude Code Plugin Marketplace** — cai dat bang `/plugin install minhnv0807/fullstack-mkt-skills`.
+Repo cung hoat dong nhu **Claude Code Plugin Marketplace** — cai dat bang `/plugin install Dinh2026/aifunel-skills`.
 
 ## Cau truc repo
 
@@ -92,10 +92,10 @@ Skill khac kiem tra file nay truoc — neu co, lay thong tin san; neu khong, de 
 
 ```bash
 # Plugin marketplace
-/plugin install minhnv0807/fullstack-mkt-skills
+/plugin install Dinh2026/aifunel-skills
 
 # Hoac clone + install script
-git clone https://github.com/minhnv0807/fullstack-mkt-skills.git
+git clone https://github.com/Dinh2026/aifunel-skills.git
 cd fullstack-mkt-skills
 ./install.sh --global
 ```
@@ -185,3 +185,4 @@ refactor: restructure Z skill
 - [Agent Skills Spec](https://agentskills.io/specification.md)
 - [Claude Code Docs](https://docs.claude.com/en/docs/claude-code)
 - [Conventional Commits](https://www.conventionalcommits.org)
+

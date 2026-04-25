@@ -1,4 +1,4 @@
-# Contributing
+﻿# Contributing
 
 Cam on vi muon dong gop! Day la huong dan chi tiet.
 
@@ -8,7 +8,7 @@ Cam on vi muon dong gop! Day la huong dan chi tiet.
 
 ### 1. Bao loi / De xuat
 
-- [Open an issue](https://github.com/minhnv0807/fullstack-mkt-skills/issues/new/choose)
+- [Open an issue](https://github.com/Dinh2026/aifunel-skills/issues/new/choose)
 - Mo ta ro: Van de gi? Skill nao? Cai dat sao?
 - Dinh kem screenshot / vi du neu co the
 
@@ -183,3 +183,4 @@ PR bi reject hoac issue bi close khong phai do tac gia — la do tieu chuan. Dun
 ## License
 
 Dong gop cua ban se tu dong theo MIT License cua repo.
+

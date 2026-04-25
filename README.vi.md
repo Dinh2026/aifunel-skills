@@ -1,4 +1,4 @@
-<p align="center">
+﻿<p align="center">
   <a href="README.md"><img src="https://img.shields.io/badge/Language-English-blue?style=for-the-badge" alt="English"/></a>
   <a href="README.vi.md"><img src="https://img.shields.io/badge/Ng%C3%B4n%20ng%E1%BB%AF-Ti%E1%BA%BFng%20Vi%E1%BB%87t-red?style=for-the-badge" alt="Tieng Viet"/></a>
 </p>
@@ -17,7 +17,7 @@
 <p align="center">
   <strong>Bien AI thanh tro ly marketing chuyen nghiep — thiet ke cho thi truong Viet Nam.</strong>
   <br/>
-  <sub>Framework <b>Over Powers Agency</b> | Claude Code + ChatGPT + Gemini + Copilot + Cursor</sub>
+  <sub>Framework <b>Ai Funel</b> | Claude Code + ChatGPT + Gemini + Copilot + Cursor</sub>
 </p>
 
 <p align="center">
@@ -89,14 +89,14 @@ Tiet kiem **70% thoi gian** moi cuoc hoi thoai.
 
 ```bash
 # Trong Claude Code
-/plugin marketplace add minhnv0807/fullstack-mkt-skills
+/plugin marketplace add Dinh2026/aifunel-skills
 /plugin install fullstack-mkt-skills
 ```
 
 ### Option 2: Clone + Install
 
 ```bash
-git clone https://github.com/minhnv0807/fullstack-mkt-skills.git
+git clone https://github.com/Dinh2026/aifunel-skills.git
 cd fullstack-mkt-skills
 ```
 
@@ -399,19 +399,19 @@ git commit -m "feat(skill): add ten-skill-moi"
 
 ## Thanks & Credits
 
-- **Inspired by:** [coreyhaines31/marketingskills](https://github.com/coreyhaines31/marketingskills) — foundation skill concept + plugin spec
+- **Inspired by:** [Ai Funel Marketing Skills](https://github.com/Ai Funel Marketing Skills) — foundation skill concept + plugin spec
 - **Spec:** [Agent Skills Spec](https://agentskills.io)
-- **Framework:** Over Powers Agency — thi truong VN 2025-2026
+- **Framework:** Ai Funel — thi truong VN 2025-2026
 
 ---
 
 ## Star History
 
-<a href="https://star-history.com/#minhnv0807/fullstack-mkt-skills&Date">
+<a href="https://star-history.com/#Dinh2026/aifunel-skills&Date">
  <picture>
-   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/svg?repos=minhnv0807/fullstack-mkt-skills&type=Date&theme=dark" />
-   <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/svg?repos=minhnv0807/fullstack-mkt-skills&type=Date" />
-   <img alt="Star History Chart" src="https://api.star-history.com/svg?repos=minhnv0807/fullstack-mkt-skills&type=Date" />
+   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/svg?repos=Dinh2026/aifunel-skills&type=Date&theme=dark" />
+   <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/svg?repos=Dinh2026/aifunel-skills&type=Date" />
+   <img alt="Star History Chart" src="https://api.star-history.com/svg?repos=Dinh2026/aifunel-skills&type=Date" />
  </picture>
 </a>
 
@@ -426,7 +426,7 @@ MIT — tu do su dung, chinh sua, phan phoi.
 ---
 
 <p align="center">
-  <strong>Framework:</strong> Over Powers Agency
+  <strong>Framework:</strong> Ai Funel
   <br/>
   <strong>Benchmark:</strong> Thi truong Viet Nam 2025-2026
   <br/>
@@ -436,3 +436,6 @@ MIT — tu do su dung, chinh sua, phan phoi.
 <p align="center">
   <sub>Built with AI, for marketers who use AI.</sub>
 </p>
+
+
+

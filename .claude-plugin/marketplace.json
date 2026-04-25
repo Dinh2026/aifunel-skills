@@ -1,13 +1,13 @@
-{
+﻿{
   "name": "fullstack-mkt-skills",
   "owner": {
-    "name": "Over Powers Agency",
+    "name": "Ai Funel",
     "url": "https://opa.business"
   },
   "metadata": {
     "description": "Bo skill marketing toan dien cho AI agent — chien luoc, noi dung, hieu suat, van hanh. Thi truong Viet Nam 2025-2026.",
     "version": "2.0.0",
-    "repository": "https://github.com/minhnv0807/fullstack-mkt-skills"
+    "repository": "https://github.com/Dinh2026/aifunel-skills"
   },
   "plugins": [
     {
@@ -41,3 +41,5 @@
     }
   ]
 }
+
+

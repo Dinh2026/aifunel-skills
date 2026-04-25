@@ -1,4 +1,4 @@
-# He Thong Kenh — Over Powers Agency Framework
+﻿# He Thong Kenh — Ai Funel Framework
 
 > He thong kenh marketing theo hanh trinh khach hang. Moi kenh co vai tro cu the trong pheu chuyen doi.
 
@@ -138,3 +138,4 @@
 3. **Moi kenh phai co KPI rieng.** Khong do tat ca bang doanh thu.
 4. **Content tai su dung.** 1 video goc → cat 3–5 clip ngan → 1 bai blog → 1 email → 1 carousel.
 5. **Test truoc khi scale.** Chi tang ngan sach khi kenh da co ti le chuyen doi on dinh.
+

@@ -1,4 +1,4 @@
-# Changelog
+﻿# Changelog
 
 All notable changes to this project will be documented in this file.
 
@@ -32,7 +32,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Added
 - **Foundation skill:** `product-marketing-context` — all skills read `.agents/product-marketing-context.md` first. Saves ~70% time per conversation.
-- **Plugin manifest:** `.claude-plugin/marketplace.json` — install via `/plugin install minhnv0807/fullstack-mkt-skills`
+- **Plugin manifest:** `.claude-plugin/marketplace.json` — install via `/plugin install Dinh2026/aifunel-skills`
 - `AGENTS.md` — universal agent compatibility spec
 - `VERSIONS.md` — per-skill version tracking
 - `validate-skills.sh` + `validate-skills.ps1` — spec validators
@@ -52,14 +52,14 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - Project structure in README reflects new folder-per-skill layout
 
 ### Credits
-- Inspired by [coreyhaines31/marketingskills](https://github.com/coreyhaines31/marketingskills) — foundation skill concept + plugin spec structure
+- Inspired by [Ai Funel Marketing Skills](https://github.com/Ai Funel Marketing Skills) — foundation skill concept + plugin spec structure
 
 ---
 
 ## [1.1.0] — 2026-04-23
 
 ### Changed
-- Rebrand: "Run By Linh" → "Over Powers Agency"
+- Rebrand: "Run By Linh" → "Ai Funel"
 - Redesigned README with badges, diagrams, visual tables
 - Added star history chart
 
@@ -88,7 +88,10 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - **Minor (1.X.0):** New skill added, new major feature
 - **Patch (1.0.X):** Bug fixes, benchmark updates, syntax corrections
 
-[Unreleased]: https://github.com/minhnv0807/fullstack-mkt-skills/compare/v2.0.0...HEAD
-[2.0.0]: https://github.com/minhnv0807/fullstack-mkt-skills/releases/tag/v2.0.0
-[1.1.0]: https://github.com/minhnv0807/fullstack-mkt-skills/compare/v1.0.0...v1.1.0
-[1.0.0]: https://github.com/minhnv0807/fullstack-mkt-skills/releases/tag/v1.0.0
+[Unreleased]: https://github.com/Dinh2026/aifunel-skills/compare/v2.0.0...HEAD
+[2.0.0]: https://github.com/Dinh2026/aifunel-skills/releases/tag/v2.0.0
+[1.1.0]: https://github.com/Dinh2026/aifunel-skills/compare/v1.0.0...v1.1.0
+[1.0.0]: https://github.com/Dinh2026/aifunel-skills/releases/tag/v1.0.0
+
+
+

@@ -1,4 +1,4 @@
-# Best Practices
+﻿# Best Practices
 
 Power-user patterns for getting the most out of these skills.
 
@@ -264,7 +264,7 @@ Don't edit `skills/*/SKILL.md` unless you know what you're doing. Fork instead:
 vim skills/05-copy-quang-cao/SKILL.md
 
 # Right: fork and customize
-gh repo fork minhnv0807/fullstack-mkt-skills
+gh repo fork Dinh2026/aifunel-skills
 ```
 
 ### 4. Ignoring benchmarks
@@ -343,4 +343,5 @@ Workflow combines skill + shell + CRM export.
 - [Getting Started](getting-started.md) — new user onboarding
 - [CONTRIBUTING.md](../CONTRIBUTING.md) — how to contribute
 - [Agent Skills Spec](https://agentskills.io) — official spec
-- [GitHub Discussions](https://github.com/minhnv0807/fullstack-mkt-skills/discussions) — community Q&A
+- [GitHub Discussions](https://github.com/Dinh2026/aifunel-skills/discussions) — community Q&A
+

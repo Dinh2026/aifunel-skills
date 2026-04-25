@@ -1,4 +1,4 @@
-# Versions
+﻿# Versions
 
 > Theo doi phien ban cua tat ca skills. Agent co the so sanh voi ban local de biet can cap nhat.
 
@@ -60,11 +60,11 @@
 
 **Plugin compat:**
 - Repo is now an official Claude Code Plugin Marketplace
-- Install via: `/plugin install minhnv0807/fullstack-mkt-skills`
+- Install via: `/plugin install Dinh2026/aifunel-skills`
 
 ### 2026-04-23 — v1.1.0
 
-- Rebrand: Run By Linh → Over Powers Agency
+- Rebrand: Run By Linh → Ai Funel
 - Redesign README with badges, diagrams, visual tables
 - Add star history chart
 
@@ -88,8 +88,10 @@
 
 ```bash
 # Check if local is outdated
-curl -s https://raw.githubusercontent.com/minhnv0807/fullstack-mkt-skills/master/VERSIONS.md | head -30
+curl -s https://raw.githubusercontent.com/Dinh2026/aifunel-skills/master/VERSIONS.md | head -30
 
 # Update all skills
 cd ~/.claude/skills/marketing && git pull
 ```
+
+

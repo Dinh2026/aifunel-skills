@@ -1,4 +1,4 @@
-# Getting Started
+﻿# Getting Started
 
 Full onboarding guide from install to first marketing plan.
 
@@ -22,7 +22,7 @@ Optional but recommended:
 
 ```bash
 # In Claude Code, type:
-/plugin marketplace add minhnv0807/fullstack-mkt-skills
+/plugin marketplace add Dinh2026/aifunel-skills
 /plugin install fullstack-mkt-skills
 ```
 
@@ -31,7 +31,7 @@ Skills auto-activate based on trigger phrases. Just describe what you need.
 ### Path B: Clone + Global Install
 
 ```bash
-git clone https://github.com/minhnv0807/fullstack-mkt-skills.git
+git clone https://github.com/Dinh2026/aifunel-skills.git
 cd fullstack-mkt-skills
 
 # macOS / Linux
@@ -311,4 +311,5 @@ Use benchmarks as reference, not absolute.
 3. **Join discussions** on GitHub Discussions tab
 4. **Contribute** your own skill — see CONTRIBUTING.md
 
-Questions? Open an issue: [github.com/minhnv0807/fullstack-mkt-skills/issues](https://github.com/minhnv0807/fullstack-mkt-skills/issues)
+Questions? Open an issue: [github.com/Dinh2026/aifunel-skills/issues](https://github.com/Dinh2026/aifunel-skills/issues)
+
